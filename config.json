@@ -1,0 +1,15 @@
+{
+    "watch_path": "",
+    "vt_api_key": "967b0898b853f11c4ba6fbacd27ed006c3bdf904de1202d8b8924a15ff697f51",
+    "email_notify": true,
+    "email_to": "shaik303196@gmail.com",
+    "email_from": "",
+    "email_smtp_server": "smtp.gmail.com",
+    "email_smtp_port": 587,
+    "email_password": "",
+    "quarantine_path": "quarantine",
+    "logs_path": "logs",
+    "auto_open_for_monitoring": false,
+    "monitor_run_seconds": 6,
+    "gui_start_monitor": false
+}

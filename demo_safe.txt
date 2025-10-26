@@ -1,0 +1,2 @@
+This is a harmless demo text file. No issues.
+You can use this to test FileGuard AI detection (it should be low risk).
